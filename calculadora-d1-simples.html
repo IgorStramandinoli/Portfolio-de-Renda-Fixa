@@ -418,16 +418,16 @@
         
         <div class="card">
             <h2>Bem-vindo ao Simulador</h2>
-            <p>Este simulador foi desenvolvido para ajudar você a entender e calcular o impacto da precificação de crédito privado na marcação a mercado em D+1, permitindo que você possa antecipar esse efeito ao seu cliente.</p>
+            <p>Este simulador foi desenvolvido para ajudar você a entender e calcular o impacto da precificação de crédito privado na marcação a mercado em D+1, permitindo antecipar esse efeito antes da aplicação.</p>
             
             <div class="highlight-box">
                 <h3>Por que isso é importante?</h3>
                 <p>A compreensão do impacto em D+1 possibilita:</p>
                 <ul>
-                    <li>Maior transparência nas negociações com o cliente</li>
-                    <li>Antecipar possíveis questionamentos sobre a variação de preço</li>
-                    <li>Demonstrar conhecimento técnico sobre o produto</li>
-                    <li>Fortalecer a relação de confiança com o cliente</li>
+                    <li>Mais transparência sobre o que esperar do investimento</li>
+                    <li>Entender antes a variação de preço do dia seguinte</li>
+                    <li>Conhecer melhor o funcionamento do produto</li>
+                    <li>Evitar decisões precipitadas diante da marcação</li>
                 </ul>
             </div>
         </div>
@@ -435,7 +435,7 @@
         <div class="tabs">
             <div class="tab active" data-tab="simulador">Simulador</div>
             <div class="tab" data-tab="passo-a-passo">Passo a Passo</div>
-            <div class="tab" data-tab="argumentos">Argumentos Comerciais</div>
+            <div class="tab" data-tab="argumentos">Como Explicar</div>
         </div>
         
         <div id="simulador" class="tab-content active">
@@ -529,7 +529,7 @@
                 
                 <div class="highlight-box" style="border: 1px solid #1D4D52;">
                     <h3>Explicação do Resultado</h3>
-                    <p id="explicacao-resultado">O impacto em D+1 na marcação a mercado é calculado pela diferença entre o valor contratado e o valor indicativo do dia anterior (que será utilizado para a marcação a mercado). Esta diferença representa o impacto que o cliente verá em sua carteira no dia seguinte à contratação.</p>
+                    <p id="explicacao-resultado">O impacto em D+1 na marcação a mercado é calculado pela diferença entre o valor contratado e o valor indicativo do dia anterior (que será utilizado para a marcação a mercado). Esta diferença representa o impacto que o investidor verá em sua carteira no dia seguinte à contratação.</p>
                 </div>
             </div>
         </div>
@@ -605,22 +605,22 @@
         </div>
         
         <div id="argumentos" class="tab-content">
-            <h3>Argumentos Comerciais para Clientes</h3>
-            <p>Utilize estes argumentos para converter o conhecimento técnico em valor para seus clientes.</p>
+            <h3>Como Explicar o Conceito</h3>
+            <p>Quatro formas simples de explicar o impacto em D+1.</p>
             
             <div class="highlight-box" style="background-color: rgba(236, 112, 0, 0.1); border-left: 4px solid var(--laranja);">
-                <h3 style="color: var(--laranja);">Transparência como Diferencial</h3>
-                <p>"Antes de efetivarmos esta operação de crédito privado, gostaria de mostrar a você o impacto que teremos na marcação a mercado amanhã. Esta transparência nos permite tomar decisões mais informadas."</p>
+                <h3 style="color: var(--laranja);">Transparência</h3>
+                <p>"Antes de aplicar em crédito privado, vale conhecer o impacto que a marcação a mercado terá no dia seguinte. Essa transparência permite decisões mais informadas."</p>
             </div>
             
             <div class="highlight-box" style="background-color: rgba(236, 112, 0, 0.1); border-left: 4px solid var(--laranja);">
                 <h3 style="color: var(--laranja);">Explicação Técnica Simplificada</h3>
-                <p>"Quando compramos este título a uma taxa de X%, diferente da taxa indicativa de mercado (Y%), haverá uma marcação a mercado que impactará o valor da sua carteira em aproximadamente R$ Z no próximo dia. Isto é apenas um ajuste contábil, não um ganho ou perda real, e não afeta o rendimento final do título se mantido até o vencimento."</p>
+                <p>"Quando o título é comprado a uma taxa de X%, diferente da taxa indicativa de mercado (Y%), a marcação a mercado altera o valor da carteira em aproximadamente R$ Z no dia seguinte. É um ajuste de preço, não um ganho ou perda realizado, e não afeta o rendimento final do título se mantido até o vencimento."</p>
             </div>
             
             <div class="highlight-box" style="background-color: rgba(236, 112, 0, 0.1); border-left: 4px solid var(--laranja);">
-                <h3 style="color: var(--laranja);">Valor da Assessoria</h3>
-                <p>"Poucos assessores conseguem antecipar este impacto com precisão. Fazemos esta análise para evitar surpresas e garantir que você entenda completamente os movimentos da sua carteira."</p>
+                <h3 style="color: var(--laranja);">Previsibilidade</h3>
+                <p>"É possível estimar esse impacto com precisão antes da aplicação, o que evita surpresas e ajuda a entender os movimentos da carteira."</p>
             </div>
             
             <div class="highlight-box" style="background-color: rgba(236, 112, 0, 0.1); border-left: 4px solid var(--laranja);">
@@ -745,7 +745,7 @@
             }
             
             // Personalizar explicação
-            let explicacao = `Nesta simulação, ao contratar o título a uma taxa de ${taxaContratada.toFixed(2)}% (PU de ${puContratado.toFixed(2)}), quando a taxa indicativa é de ${taxaIndicativa.toFixed(2)}% (PU de ${puIndicativo.toFixed(2)}), o cliente terá um impacto de ${formatCurrency(Math.abs(diferenca))} em D+1 na marcação a mercado para a quantidade de ${quantidade} títulos.`;
+            let explicacao = `Nesta simulação, ao contratar o título a uma taxa de ${taxaContratada.toFixed(2)}% (PU de ${puContratado.toFixed(2)}), quando a taxa indicativa é de ${taxaIndicativa.toFixed(2)}% (PU de ${puIndicativo.toFixed(2)}), o investidor terá um impacto de ${formatCurrency(Math.abs(diferenca))} em D+1 na marcação a mercado para a quantidade de ${quantidade} títulos.`;
             
             if (puDiff < 0) {
                 explicacao += ` Como o PU indicativo é menor que o PU contratado, este será um impacto negativo, representando apenas uma marcação contábil inicial, que será compensada pelo rendimento do título ao longo do tempo se mantido até o vencimento.`;

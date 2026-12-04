@@ -910,8 +910,7 @@
                     <h4>Liquidez não é binária, é um espectro mensurável</h4>
                     <p>Ao contrário do que muitas pessoas pensam, a liquidez não é uma característica binária
                         ("tem" ou "não tem"), mas sim um espectro contínuo que pode ser quantificado. Os especialistas
-                        que dominam as métricas de liquidez conseguem oferecer orientações muito mais precisas aos
-                        clientes.</p>
+                        que dominam as métricas de liquidez conseguem avaliar o risco de forma muito mais precisa.</p>
                 </div>
 
                 <div class="chart-container">
@@ -1673,7 +1672,7 @@
                             <h4>A parcela de liquidez representa ~25% do spread total</h4>
                             <p>Em média, 25% do spread de crédito privado é composto pelo prêmio de liquidez. Esta é uma
                                 oportunidade
-                                significativa para clientes com horizonte de longo prazo e que não necessitam de saídas
+                                significativa para investidores com horizonte de longo prazo e que não necessitam de saídas
                                 rápidas da posição.
                             </p>
                         </div>
@@ -2312,28 +2311,24 @@
             </section>
 
             <section class="secao" id="argumentos-comerciais">
-                <h2>Transformando Conhecimento Técnico em Argumentos Comerciais</h2>
+                <h2>Como a Liquidez Muda a Análise por Perfil</h2>
 
                 <div class="flexrow">
                     <div class="card">
-                        <h3>Para Clientes Conservadores</h3>
+                        <h3>Para Perfis Conservadores</h3>
                         <ul>
-                            <li>"Podemos estimar previamente o impacto em D+1 com base na nossa modelagem avançada de
-                                liquidez"</li>
-                            <li>"Estruturamos uma camada de alta liquidez de 40% para minimizar o impacto de resgates
-                                inesperados"</li>
-                            <li>"Nossa análise técnica identifica papéis com menor sensibilidade a cenários de stress"
-                            </li>
+                            <li>O impacto em D+1 pode ser estimado antes da aplicação, a partir de métricas de liquidez</li>
+                            <li>Uma parcela de alta liquidez (no exemplo, 40%) reduz o impacto de resgates inesperados</li>
+                            <li>A análise de liquidez ajuda a identificar papéis menos sensíveis a cenários de stress</li>
                         </ul>
                     </div>
 
                     <div class="card">
-                        <h3>Para Clientes Moderados/Arrojados</h3>
+                        <h3>Para Perfis Moderados/Arrojados</h3>
                         <ul>
-                            <li>"O prêmio de liquidez representa em média 25% do spread - uma oportunidade para
-                                investidores de longo prazo"</li>
-                            <li>"Nossa abordagem permite capturar spreads maiores de forma controlada e consciente"</li>
-                            <li>"Podemos criar uma camada tática de 20% em papéis com maior prêmio de liquidez"</li>
+                            <li>O prêmio de liquidez pode representar parte relevante do spread (no exemplo, cerca de 25%), o que interessa a quem tem horizonte longo</li>
+                            <li>Spreads maiores vêm acompanhados de menor liquidez e pedem controle de concentração</li>
+                            <li>Uma parcela tática (no exemplo, 20%) em papéis com maior prêmio de liquidez é uma forma de capturar esse prêmio</li>
                         </ul>
                     </div>
                 </div>
@@ -2345,7 +2340,7 @@
                         <li>O bid-ask spread é um indicador valioso, mas insuficiente para avaliar toda a liquidez</li>
                         <li>As tesourarias são atores centrais na formação de preços e liquidez</li>
                         <li>O comportamento da liquidez é não-linear em momentos de stress</li>
-                        <li>A antecipação do impacto em D+1 é um diferencial técnico e comercial</li>
+                        <li>O impacto em D+1 pode ser estimado antes da aplicação</li>
                     </ol>
                 </div>
             </section>
@@ -2834,11 +2829,11 @@
                     // Texto de recomendação
                     let recomendacao = '';
                     if (Math.abs(impactoPercentual) < 0.005) {
-                        recomendacao = 'Impacto de marcação a mercado baixo. Pode ser comunicado ao cliente com tranquilidade.';
+                        recomendacao = 'Impacto de marcação a mercado baixo. Tende a passar quase despercebido no extrato.';
                     } else if (Math.abs(impactoPercentual) < 0.015) {
-                        recomendacao = 'Impacto de marcação moderado. Vale explicar o comportamento esperado ao cliente.';
+                        recomendacao = 'Impacto de marcação moderado. Vale entender o comportamento esperado antes de aplicar.';
                     } else {
-                        recomendacao = 'Impacto de marcação relevante. É essencial preparar o cliente para potencial volatilidade.';
+                        recomendacao = 'Impacto de marcação relevante. É importante estar preparado para oscilação no extrato.';
                     }
 
                     // Atualiza a interface
@@ -3065,11 +3060,11 @@
         function getCarteirRecomendacao(perfil) {
             switch (perfil) {
                 case 'Conservador':
-                    return 'Adequada para clientes que priorizam preservação de capital e baixa volatilidade. Horizonte mínimo sugerido de 1-2 anos.';
+                    return 'Adequada para investidores que priorizam preservação de capital e baixa volatilidade. Horizonte mínimo sugerido de 1-2 anos.';
                 case 'Moderado':
-                    return 'Adequada para clientes que buscam equilíbrio entre rentabilidade e segurança. Horizonte mínimo sugerido de 2-3 anos.';
+                    return 'Adequada para investidores que buscam equilíbrio entre rentabilidade e segurança. Horizonte mínimo sugerido de 2-3 anos.';
                 case 'Arrojado/Agressivo':
-                    return 'Adequada para clientes que buscam maximizar retornos e aceitam maior volatilidade. Horizonte mínimo sugerido de 3+ anos.';
+                    return 'Adequada para investidores que buscam maximizar retornos e aceitam maior volatilidade. Horizonte mínimo sugerido de 3+ anos.';
                 default:
                     return '';
             }
@@ -4197,11 +4192,11 @@
                     // Texto de recomendação
                     let recomendacao = '';
                     if (Math.abs(impactoPercentual) < 0.005) {
-                        recomendacao = 'Impacto de marcação a mercado baixo. Pode ser comunicado ao cliente com tranquilidade.';
+                        recomendacao = 'Impacto de marcação a mercado baixo. Tende a passar quase despercebido no extrato.';
                     } else if (Math.abs(impactoPercentual) < 0.015) {
-                        recomendacao = 'Impacto de marcação moderado. Vale explicar o comportamento esperado ao cliente.';
+                        recomendacao = 'Impacto de marcação moderado. Vale entender o comportamento esperado antes de aplicar.';
                     } else {
-                        recomendacao = 'Impacto de marcação relevante. É essencial preparar o cliente para potencial volatilidade.';
+                        recomendacao = 'Impacto de marcação relevante. É importante estar preparado para oscilação no extrato.';
                     }
 
                     // Atualiza a interface

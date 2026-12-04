@@ -947,7 +947,7 @@
             <div class="tabs">
                 <button class="tab active" onclick="switchTab('teoria', this)">Teoria</button>
                 <button class="tab" onclick="switchTab('pratica', this)">Análise Setorial</button>
-                <button class="tab" onclick="switchTab('comercial', this)">Argumento Comercial</button>
+                <button class="tab" onclick="switchTab('comercial', this)">Em Linguagem Simples</button>
             </div>
 
             <div class="tab-content active" id="teoria">
@@ -1100,8 +1100,8 @@
 
             <div class="tab-content" id="comercial">
                 <div class="commercial-tip">
-                    <h4>Argumento Comercial</h4>
-                    <p>"Sr. Cliente, ao diversificar entre ratings e setores, conseguimos balancear retorno e segurança. Nossa análise setorial permite identificar oportunidades específicas e antecipar movimentos de mercado, oferecendo vantagem competitiva na gestão da sua carteira."</p>
+                    <h4>Em Linguagem Simples</h4>
+                    <p>"Diversificar entre ratings e setores ajuda a equilibrar retorno e segurança. A análise setorial mostra como cada setor reage a cenários diferentes, o que ajuda a antecipar riscos na carteira."</p>
                 </div>
                 
                 <h3>Pontos-Chave para Abordagem:</h3>
@@ -1175,8 +1175,8 @@
             </div>
 
             <div class="commercial-tip">
-                <h4>Argumento Comercial</h4>
-                <p>"Veja como um downgrade de A para BBB em um ativo com duration de 3 anos pode impactar em -2.4% no preço. Por isso, nossa análise proprietária complementa os ratings das agências, permitindo antecipar movimentos e proteger seu patrimônio."</p>
+                <h4>Em Linguagem Simples</h4>
+                <p>"Um downgrade de A para BBB em um ativo com duration de 3 anos pode reduzir o preço em cerca de 2,4%. Por isso, acompanhar os fundamentos do emissor, além do rating das agências, ajuda a antecipar movimentos."</p>
             </div>
         </div>
 
@@ -1401,8 +1401,8 @@
             </div>
 
             <div class="commercial-tip">
-                <h4>Argumento Comercial</h4>
-                <p>"Sr. Cliente, a estratégia de riding the curve permite potencializar retornos através da gestão ativa de duration. Nossa expertise em crédito privado identifica as melhores oportunidades de timing, balanceando carry e movimento de curva para maximizar seus ganhos."</p>
+                <h4>Em Linguagem Simples</h4>
+                <p>"A estratégia de riding the curve busca retorno adicional com a gestão ativa de duration: o título é vendido antes do vencimento, quando o prazo menor tende a reduzir a taxa exigida. O resultado depende do formato da curva e do carry no período."</p>
             </div>
         </div>
 
@@ -1721,8 +1721,8 @@
             </div>
             
             <div class="commercial-tip">
-                <h4>Mensagem Final para o Cliente</h4>
-                <p>"Com estas ferramentas avançadas, conseguimos não apenas <strong>proteger</strong> seu patrimônio contra downgrades e crises sistêmicas, mas também <strong>capturar oportunidades</strong> de upgrades e riding the curve. Nossa expertise em crédito privado permite uma gestão ativa e sofisticada, maximizando seus retornos ajustados ao risco através de análise quantitativa robusta."</p>
+                <h4>Mensagem Final</h4>
+                <p>"Ferramentas como estas ajudam a medir o efeito de downgrades e crises sistêmicas sobre a carteira e a avaliar oportunidades de upgrades e de riding the curve, sempre comparando retorno e risco."</p>
                 
                 <div style="margin-top: 2rem; padding: 2rem; background: rgba(166, 207, 46, 0.1); border-radius: 10px; border: 1px solid rgba(166, 207, 46, 0.3);">
                     <h5 style="color: #A6CF2E; margin-bottom: 1rem;">Vantagens Competitivas:</h5>
@@ -3143,7 +3143,7 @@
             const portfolio = appState.portfolioComposition;
             const portfolioValue = parseFloat(document.getElementById('portfolioValue').value);
             
-            let report = `RELATÓRIO DE STRESS TEST - ION CAPITAL\n`;
+            let report = `RELATÓRIO DE STRESS TEST - ANÁLISE DE CARTEIRA\n`;
             report += `Data: ${new Date().toLocaleDateString('pt-BR')}\n\n`;
             
             report += `COMPOSIÇÃO DA CARTEIRA:\n`;
@@ -3194,7 +3194,7 @@
             updateStressPortfolio();
             updateSectorConcentration();
             
-            console.log('Sistema de Análise de Crédito ION inicializado com sucesso!');
+            console.log('Sistema de Análise de Crédito inicializado com sucesso!');
         });
     </script>
 </body>
