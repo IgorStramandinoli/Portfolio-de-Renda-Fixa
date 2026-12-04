@@ -1093,8 +1093,8 @@
                 </div>
                 
                 <div class="alert-info">
-                    <h4>Estratégia Recomendada</h4>
-                    <p id="sectorStrategy">Para o setor de Agronegócio em cenário base, recomenda-se manter exposição balanceada com foco em ratings A/BBB de grandes cooperativas e traders.</p>
+                    <h4>Estratégia ilustrativa</h4>
+                    <p id="sectorStrategy">Para o setor de Agronegócio em cenário base, uma estratégia possível é manter exposição balanceada com foco em ratings A/BBB de grandes cooperativas e traders.</p>
                 </div>
             </div>
 
@@ -2953,7 +2953,7 @@
                 `A carteira apresenta ${portfolio.specGrade > 25 ? 'alta' : portfolio.specGrade > 15 ? 'média' : 'baixa'} exposição a ativos especulativos (${portfolio.specGrade}%)`,
                 `Perda máxima estimada no cenário severo: R$ ${(portfolioValue * Math.abs(results.panico.totalImpact) / 100).toFixed(1)} Mi`,
                 `Tempo estimado de recuperação: ${Math.abs(results.moderado.totalImpact) > 10 ? '18-24' : Math.abs(results.moderado.totalImpact) > 5 ? '12-18' : '6-12'} meses`,
-                `Recomenda-se ${portfolio.specGrade > 20 ? 'reduzir exposição especulativa' : 'manter composição atual'} para otimizar o perfil de risco`
+                `Leitura ilustrativa: ${portfolio.specGrade > 20 ? 'reduzir exposição especulativa' : 'manter composição atual'} otimizaria o perfil de risco`
             ];
             
             const conclusionsList = document.getElementById('stressConclusions');

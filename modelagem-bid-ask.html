@@ -910,7 +910,7 @@
                     <h4>Liquidez não é binária, é um espectro mensurável</h4>
                     <p>Ao contrário do que muitas pessoas pensam, a liquidez não é uma característica binária
                         ("tem" ou "não tem"), mas sim um espectro contínuo que pode ser quantificado. Os especialistas
-                        que dominam as métricas de liquidez conseguem oferecer recomendações muito mais precisas aos
+                        que dominam as métricas de liquidez conseguem oferecer orientações muito mais precisas aos
                         clientes.</p>
                 </div>
 
@@ -2691,7 +2691,7 @@
                     if (bidAskTotal < 0.5) {
                         recomendacao = 'Adequado para todos os perfis de investidores, inclusive aqueles com horizonte de curto prazo.';
                     } else if (bidAskTotal < 1.5) {
-                        recomendacao = 'Recomendado para investidores com horizonte de médio prazo, que podem suportar alguma volatilidade.';
+                        recomendacao = 'Mais adequado para investidores com horizonte de médio prazo, que podem suportar alguma volatilidade.';
                     } else {
                         recomendacao = 'Adequado apenas para investidores com horizonte de longo prazo, dispostos a manter o ativo até o vencimento.';
                     }
@@ -2836,7 +2836,7 @@
                     if (Math.abs(impactoPercentual) < 0.005) {
                         recomendacao = 'Impacto de marcação a mercado baixo. Pode ser comunicado ao cliente com tranquilidade.';
                     } else if (Math.abs(impactoPercentual) < 0.015) {
-                        recomendacao = 'Impacto de marcação moderado. Recomenda-se explicar o comportamento esperado ao cliente.';
+                        recomendacao = 'Impacto de marcação moderado. Vale explicar o comportamento esperado ao cliente.';
                     } else {
                         recomendacao = 'Impacto de marcação relevante. É essencial preparar o cliente para potencial volatilidade.';
                     }
@@ -3065,11 +3065,11 @@
         function getCarteirRecomendacao(perfil) {
             switch (perfil) {
                 case 'Conservador':
-                    return 'Adequada para clientes que priorizam preservação de capital e baixa volatilidade. Horizonte mínimo recomendado de 1-2 anos.';
+                    return 'Adequada para clientes que priorizam preservação de capital e baixa volatilidade. Horizonte mínimo sugerido de 1-2 anos.';
                 case 'Moderado':
-                    return 'Adequada para clientes que buscam equilíbrio entre rentabilidade e segurança. Horizonte mínimo recomendado de 2-3 anos.';
+                    return 'Adequada para clientes que buscam equilíbrio entre rentabilidade e segurança. Horizonte mínimo sugerido de 2-3 anos.';
                 case 'Arrojado/Agressivo':
-                    return 'Adequada para clientes que buscam maximizar retornos e aceitam maior volatilidade. Horizonte mínimo recomendado de 3+ anos.';
+                    return 'Adequada para clientes que buscam maximizar retornos e aceitam maior volatilidade. Horizonte mínimo sugerido de 3+ anos.';
                 default:
                     return '';
             }
@@ -4143,7 +4143,7 @@
                     if (bidAskTotal < 0.5) {
                         recomendacao = 'Adequado para todos os perfis de investidores, inclusive aqueles com horizonte de curto prazo.';
                     } else if (bidAskTotal < 1.5) {
-                        recomendacao = 'Recomendado para investidores com horizonte de médio prazo, que podem suportar alguma volatilidade.';
+                        recomendacao = 'Mais adequado para investidores com horizonte de médio prazo, que podem suportar alguma volatilidade.';
                     } else {
                         recomendacao = 'Adequado apenas para investidores com horizonte de longo prazo, dispostos a manter o ativo até o vencimento.';
                     }
@@ -4199,7 +4199,7 @@
                     if (Math.abs(impactoPercentual) < 0.005) {
                         recomendacao = 'Impacto de marcação a mercado baixo. Pode ser comunicado ao cliente com tranquilidade.';
                     } else if (Math.abs(impactoPercentual) < 0.015) {
-                        recomendacao = 'Impacto de marcação moderado. Recomenda-se explicar o comportamento esperado ao cliente.';
+                        recomendacao = 'Impacto de marcação moderado. Vale explicar o comportamento esperado ao cliente.';
                     } else {
                         recomendacao = 'Impacto de marcação relevante. É essencial preparar o cliente para potencial volatilidade.';
                     }
