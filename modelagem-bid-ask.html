@@ -2700,7 +2700,7 @@
                     document.getElementById('bid-ask-estimado').innerHTML = `<strong>Bid-Ask Spread Estimado:</strong> ${bidAskTotal.toFixed(2)}%`;
                     document.getElementById('impacto-liquidez').innerHTML = `<strong>Impacto do Rating:</strong> +${((fatorRating - 1) * 100).toFixed(0)}% | <strong>Impacto da Duration:</strong> +${((duration * beta1) * 100).toFixed(0)}%`;
                     document.getElementById('classificacao-liquidez').innerHTML = `<strong>Classificação de Liquidez:</strong> ${classificacao}`;
-                    document.getElementById('recomendacao').innerHTML = `<strong>Recomendação:</strong> ${recomendacao}`;
+                    document.getElementById('recomendacao').innerHTML = `<strong>Análise ilustrativa:</strong> ${recomendacao}`;
 
                     // Exibe o resultado
                     document.getElementById('resultado-spread').style.display = 'block';
@@ -2846,7 +2846,7 @@
                     document.getElementById('impacto-percentual').innerHTML = `<strong>Impacto Percentual:</strong> ${(impactoPercentual * 100).toFixed(2)}%`;
                     document.getElementById('bid-ask-estimado-marcacao').innerHTML = `<strong>Bid-Ask Spread Estimado:</strong> ${bidAskEstimado.toFixed(2)}%`;
                     document.getElementById('liquidez-estimada').innerHTML = `<strong>Classificação de Liquidez:</strong> ${liquidezTexto}`;
-                    document.getElementById('recomendacao-marcacao').innerHTML = `<strong>Recomendação:</strong> ${recomendacao}`;
+                    document.getElementById('recomendacao-marcacao').innerHTML = `<strong>Análise ilustrativa:</strong> ${recomendacao}`;
 
                     // Exibe o resultado
                     document.getElementById('resultado-marcacao').style.display = 'block';
@@ -3053,7 +3053,7 @@
                     <p><strong>Tempo Médio de Execução (cenário normal):</strong> D+${Math.max(1, Math.round((baixaLiquidez * 0.1) + (mediaLiquidez * 0.02)))}</p>
                     <p><strong>Índice de Liquidez:</strong> ${liquidezGeral.toFixed(0)}%</p>
                     <p><strong>Perfil da Carteira:</strong> ${perfilCarteira}</p>
-                    <p><strong>Recomendação:</strong> ${getCarteirRecomendacao(perfilCarteira)}</p>
+                    <p><strong>Análise ilustrativa:</strong> ${getCarteirRecomendacao(perfilCarteira)}</p>
                 `;
             }
 
@@ -4152,7 +4152,7 @@
                     document.getElementById('bid-ask-estimado').innerHTML = `<strong>Bid-Ask Spread Estimado:</strong> ${bidAskTotal.toFixed(2)}%`;
                     document.getElementById('impacto-liquidez').innerHTML = `<strong>Impacto do Rating:</strong> +${((result.components.ratingImpact - 1) * 100).toFixed(0)}% | <strong>Impacto da Duration:</strong> +${(result.components.durationImpact * 100).toFixed(0)}%`;
                     document.getElementById('classificacao-liquidez').innerHTML = `<strong>Classificação de Liquidez:</strong> ${classificacao}`;
-                    document.getElementById('recomendacao').innerHTML = `<strong>Recomendação:</strong> ${recomendacao}`;
+                    document.getElementById('recomendacao').innerHTML = `<strong>Análise ilustrativa:</strong> ${recomendacao}`;
 
                     // Exibe o resultado
                     document.getElementById('resultado-spread').style.display = 'block';
@@ -4209,7 +4209,7 @@
                     document.getElementById('impacto-percentual').innerHTML = `<strong>Impacto Percentual:</strong> ${(impactoPercentual * 100).toFixed(2)}%`;
                     document.getElementById('bid-ask-estimado-marcacao').innerHTML = `<strong>Bid-Ask Spread Estimado:</strong> ${bidAskEstimado.toFixed(2)}%`;
                     document.getElementById('liquidez-estimada').innerHTML = `<strong>Classificação de Liquidez:</strong> ${liquidezTexto}`;
-                    document.getElementById('recomendacao-marcacao').innerHTML = `<strong>Recomendação:</strong> ${recomendacao}`;
+                    document.getElementById('recomendacao-marcacao').innerHTML = `<strong>Análise ilustrativa:</strong> ${recomendacao}`;
 
                     // Exibe o resultado
                     document.getElementById('resultado-marcacao').style.display = 'block';
